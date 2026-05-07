@@ -1,0 +1,22 @@
+{
+  "name": "nb-claude-toolkit",
+  "owner": {
+    "name": "Nicolás Bisquertt",
+    "email": "nbisquertt@gmail.com",
+    "url": "https://github.com/nbisquertt"
+  },
+  "metadata": {
+    "description": "Marketplace personal de plugins de Claude Code para proyectos TypeScript/Next.js/Prisma",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "nb-toolkit",
+      "source": "./nb-toolkit",
+      "description": "Agents, hooks de seguridad y coordinación multi-ventana para proyectos Next.js + Prisma + TypeScript",
+      "version": "0.1.0",
+      "category": "development",
+      "tags": ["nextjs", "prisma", "typescript", "security", "tdd"]
+    }
+  ]
+}

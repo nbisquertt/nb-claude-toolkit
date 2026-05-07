@@ -1,0 +1,11 @@
+{
+  "name": "nb-toolkit",
+  "version": "0.1.0",
+  "description": "Agents, hooks y utilidades reusables para proyectos TypeScript/Next.js/Prisma de @nbisquertt",
+  "author": {
+    "name": "Nicolás Bisquertt",
+    "email": "nbisquertt@gmail.com"
+  },
+  "homepage": "https://github.com/nbisquertt/nb-claude-toolkit",
+  "keywords": ["nextjs", "typescript", "prisma", "tdd", "security"]
+}
